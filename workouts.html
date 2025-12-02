@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitTrack - Workouts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo">FT</div><div><h1>FitTrack</h1></div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="workouts.html">Workouts</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="join-btn">Join Now</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section style="text-align:center;margin-bottom:26px">
+      <h2>Workout & Diet Plans</h2>
+      <p style="color:var(--muted)">Choose from our expertly designed programs to reach your goals</p>
+    </section>
+
+    <section style="margin-bottom:18px">
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="badge">All Levels</button>
+        <button class="badge">Beginner</button>
+        <button class="badge">Intermediate</button>
+        <button class="badge">Advanced</button>
+      </div>
+    </section>
+
+    <section class="grid-3">
+      <div class="workout card">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1558611848-73f7eb4001d1?auto=format&fit=crop&w=1400&q=80')"></div>
+        <div class="meta">
+          <h3>Upper Body Strength</h3>
+          <p class="small">by Alex Martinez</p>
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">45 min</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">320 cal</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">4 ex</div>
+          </div>
+          <a class="join-btn" href="#" style="display:block;margin-top:12px;text-align:center">View Details</a>
+        </div>
+      </div>
+
+      <div class="workout card">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1546484959-f5f6a6a3b8a2?auto=format&fit=crop&w=1400&q=80')"></div>
+        <div class="meta">
+          <h3>HIIT Cardio Blast</h3>
+          <p class="small">by David Brown</p>
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">30 min</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">450 cal</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">4 ex</div>
+          </div>
+          <a class="join-btn" href="#" style="display:block;margin-top:12px;text-align:center">View Details</a>
+        </div>
+      </div>
+
+      <div class="workout card">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1546484959-f5f6a6a3b8a2?auto=format&fit=crop&w=1400&q=80&sat=-30')"></div>
+        <div class="meta">
+          <h3>Yoga Flow</h3>
+          <p class="small">by Jessica Lee</p>
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">60 min</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">200 cal</div>
+            <div class="card" style="padding:12px;background:rgba(255,255,255,0.02)">4 ex</div>
+          </div>
+          <a class="join-btn" href="#" style="display:block;margin-top:12px;text-align:center">View Details</a>
+        </div>
+      </div>
+
+    </section>
+
+    <section style="margin-top:28px">
+      <h3>More Programs</h3>
+      <div class="grid-3" style="margin-top:12px">
+        <!-- replicate more cards -->
+        <div class="workout card">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=1400&q=80')"></div>
+          <div class="meta">
+            <h3>Lower Body Power</h3>
+            <p class="small">by Alex Martinez</p>
+            <a class="join-btn" href="#" style="margin-top:12px;display:block;text-align:center">View Details</a>
+          </div>
+        </div>
+
+        <div class="workout card">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1558611848-73f7eb4001d1?auto=format&fit=crop&w=1400&q=80')"></div>
+          <div class="meta">
+            <h3>Core Conditioning</h3>
+            <p class="small">by David Brown</p>
+            <a class="join-btn" href="#" style="margin-top:12px;display:block;text-align:center">View Details</a>
+          </div>
+        </div>
+
+        <div class="workout card">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1400&q=80')"></div>
+          <div class="meta">
+            <h3>Full Body Circuit</h3>
+            <p class="small">by Jessica Lee</p>
+            <a class="join-btn" href="#" style="margin-top:12px;display:block;text-align:center">View Details</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="footer">© 2025 FitTrack</footer>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

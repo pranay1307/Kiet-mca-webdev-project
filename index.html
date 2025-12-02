@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitTrack - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a href="index.html" class="brand" style="text-decoration:none; color:inherit;">
+      <div class="logo">FT</div>
+      <div>
+        <h1 style="cursor:pointer;">FitTrack</h1>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="workouts.html">Workouts</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="join-btn">Join Now</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="tag">🚀 Transform Your Fitness Journey</div>
+        <h2>Achieve Your Fitness Goals with <span style="color:var(--accent)">FitTrack</span></h2>
+        <p>Personalized workouts, nutrition tracking, and an intelligent dashboard that keeps you motivated.</p>
+        <div style="margin-top:18px">
+          <a class="join-btn btn-animate" href="signup.html">Start Free Trial</a>
+        </div>
+      </div>
+      <div style="width:340px">
+        <div class="card" style="padding:18px">
+          <h3 style="margin-bottom:10px">Member Login</h3>
+          <p style="color:var(--muted);font-size:14px">Access your dashboard and continue tracking.</p>
+          <a href="login.html" class="join-btn" style="display:inline-block;margin-top:12px">Login</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <div class="grid-4">
+        <div class="card stat">
+          <div class="label">BMI</div>
+          <div class="value">24.3</div>
+          <div class="label">Normal Range</div>
+        </div>
+        <div class="card stat">
+          <div class="label">Weight</div>
+          <div class="value">75 kg</div>
+          <div class="label">Target: 70 kg</div>
+        </div>
+        <div class="card stat">
+          <div class="label">Calories Burned</div>
+          <div class="value">2,340</div>
+          <div class="label">This Week</div>
+        </div>
+        <div class="card stat">
+          <div class="label">Workout Time</div>
+          <div class="value">5.2 hrs</div>
+          <div class="label">This Week</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <div style="display:flex;gap:20px;align-items:start">
+        <div style="flex:2">
+          <div class="card">
+            <h3>Today's Workout</h3>
+            <div style="margin-top:12px" class="workout">
+              <div class="thumb"
+                style="background-image:url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1400&q=80')">
+              </div>
+              <div class="meta">
+                <h3>Upper Body Strength</h3>
+                <p class="small">Duration • 45 min • Exercises 8 • Est. Calories 320</p>
+                <a class="join-btn" href="workouts.html">Start Workout</a>
+              </div>
+            </div>
+
+            <div style="margin-top:18px">
+              <h4 style="color:var(--muted);margin-bottom:10px">Recent Activities</h4>
+              <div class="card" style="background:rgba(255,255,255,0.02);padding:12px">
+                <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);margin-bottom:10px">Bench
+                  Press - 4 sets</div>
+                <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);margin-bottom:10px">
+                  Pull-ups - 3 sets</div>
+                <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);">Shoulder Press - 4 sets
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="flex:1">
+          <div class="card">
+            <h4>Goals Progress</h4>
+            <div style="margin-top:12px">
+              <div style="display:flex;justify-content:space-between"><small style="color:var(--muted)">Weight
+                  Loss</small><small>8/10 kg</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0">
+                <div style="width:80%;height:100%;background:linear-gradient(90deg,#16a34a,#34d399);border-radius:8px">
+                </div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;margin-top:8px"><small
+                  style="color:var(--muted)">Weekly Workouts</small><small>14/20</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0">
+                <div style="width:70%;height:100%;background:linear-gradient(90deg,#3b82f6,#60a5fa);border-radius:8px">
+                </div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;margin-top:8px"><small
+                  style="color:var(--muted)">Protein Intake</small><small>120/150 g/day</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0">
+                <div style="width:80%;height:100%;background:linear-gradient(90deg,#8b5cf6,#60a5fa);border-radius:8px">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:40px">
+      <div class="grid-3">
+        <div class="card">
+          <h3>Weight Trend (6 Months)</h3>
+          <canvas id="weightTrend"></canvas>
+        </div>
+        <div class="card">
+          <h3>Workouts This Week</h3>
+          <canvas id="workoutsBar"></canvas>
+        </div>
+        <div class="card">
+          <h3>Live Coaching</h3>
+          <p style="color:var(--muted)">Join live group sessions and watch your progress accelerate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:40px">
+      <h3>Popular Workouts</h3>
+      <div style="margin-top:12px" class="grid-3">
+        <div class="workout card">
+          <div class="thumb"
+            style="background-image:url('https://images.unsplash.com/photo-1558611848-73f7eb4001d1?auto=format&fit=crop&w=1400&q=80')">
+          </div>
+          <div class="meta">
+            <h3>HIIT Cardio Blast</h3>
+            <p class="small">by David Brown • 30 min • 450 cal</p>
+            <a class="join-btn" href="workouts.html" style="margin-top:8px;display:inline-block">View Details</a>
+          </div>
+        </div>
+
+        <div class="workout card">
+          <div class="thumb"
+            style="background-image:url('https://images.unsplash.com/photo-1546484959-f5f6a6a3b8a2?auto=format&fit=crop&w=1400&q=80')">
+          </div>
+          <div class="meta">
+            <h3>Yoga Flow</h3>
+            <p class="small">by Jessica Lee • 60 min • 200 cal</p>
+            <a class="join-btn" href="workouts.html" style="margin-top:8px;display:inline-block">View Details</a>
+          </div>
+        </div>
+
+        <div class="workout card">
+          <div class="thumb"
+            style="background-image:url('https://images.unsplash.com/photo-1571019613571-58ae7b6a9c5f?auto=format&fit=crop&w=1400&q=80')">
+          </div>
+          <div class="meta">
+            <h3>Lower Body Power</h3>
+            <p class="small">by Alex Martinez • 50 min • 380 cal</p>
+            <a class="join-btn" href="workouts.html" style="margin-top:8px;display:inline-block">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:40px">
+      <div class="cta-large card">
+        <h2 style="font-size:36px;margin-bottom:8px">Not sure which plan to choose?</h2>
+        <p style="color:rgba(255,255,255,0.9);margin-bottom:16px">Talk to our team for a personalized recommendation
+          based on your goals.</p>
+        <a href="contact.html" class="join-btn">Talk to Our Team</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © 2025 FitTrack • Built with energy 💪
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="scripts.js"></script>
+</body>
+
+</html>

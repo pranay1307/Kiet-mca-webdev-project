@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitTrack - Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo">FT</div><div><h1>FitTrack</h1></div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="workouts.html">Workouts</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+      <a href="signup.html" class="join-btn">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="container" style="max-width:920px">
+    <section style="display:flex;gap:28px;align-items:center;margin-top:22px">
+      <div style="flex:1">
+        <div class="card" style="padding:30px">
+          <h2 style="margin-bottom:8px">Welcome Back</h2>
+          <p style="color:var(--muted);margin-bottom:18px">Login to access your personalized dashboard.</p>
+          <form onsubmit="event.preventDefault(); alert('Login (demo)')">
+            <input placeholder="Email" style="width:100%;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);margin-bottom:12px" />
+            <input placeholder="Password" type="password" style="width:100%;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);margin-bottom:12px" />
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+              <label style="color:var(--muted)"><input type="checkbox" /> Remember me</label>
+              <a href="#" style="color:var(--accent)">Forgot?</a>
+            </div>
+            <button class="join-btn" style="width:100%;padding:12px" type="submit">Login</button>
+          </form>
+
+          <div style="text-align:center;color:var(--muted);margin-top:12px">Don't have an account? <a href="signup.html" style="color:var(--accent)">Sign up</a></div>
+        </div>
+      </div>
+
+      <div style="flex:1">
+        <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=900&q=80" style="width:100%;border-radius:12px;object-fit:cover" />
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

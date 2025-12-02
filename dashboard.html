@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitTrack - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">FT</div>
+      <div><h1>FitTrack</h1></div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="workouts.html">Workouts</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="join-btn">Join Now</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section style="margin-bottom:24px">
+      <h2>Welcome back, John 👋</h2>
+      <p style="color:var(--muted)">Here's your fitness overview for today</p>
+    </section>
+
+    <section>
+      <div class="grid-4">
+        <div class="card stat">
+          <div><small class="label">BMI</small></div>
+          <div class="value">24.3</div>
+          <small class="label">Normal Range</small>
+        </div>
+        <div class="card stat">
+          <div><small class="label">Weight</small></div>
+          <div class="value">75 kg</div>
+          <small class="label">Target: 70 kg</small>
+        </div>
+        <div class="card stat">
+          <div><small class="label">Calories Burned</small></div>
+          <div class="value">2,340</div>
+          <small class="label">This Week</small>
+        </div>
+        <div class="card stat">
+          <div><small class="label">Workout Time</small></div>
+          <div class="value">5.2 hrs</div>
+          <small class="label">This Week</small>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <div style="display:flex;gap:20px;align-items:flex-start">
+        <div style="flex:2">
+          <div class="card">
+            <h3>Today's Workout</h3>
+            <div style="margin-top:12px" class="workout">
+              <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1594737625785-3bb5a0a4f8dd?auto=format&fit=crop&w=1400&q=80')"></div>
+              <div class="meta">
+                <h3>Upper Body Strength</h3>
+                <div class="row" style="justify-content:space-between;margin-top:8px">
+                  <div><small style="color:var(--muted)">Duration</small><div style="font-weight:700">45 min</div></div>
+                  <div><small style="color:var(--muted)">Exercises</small><div style="font-weight:700">8</div></div>
+                  <div><small style="color:var(--muted)">Est. Calories</small><div style="font-weight:700">320</div></div>
+                </div>
+                <a class="join-btn" href="#" style="display:block;margin-top:12px;text-align:center">Start Workout</a>
+              </div>
+            </div>
+
+            <div style="margin-top:18px">
+              <h4 style="color:var(--muted)">Recent Activities</h4>
+              <div style="margin-top:12px">
+                <div class="card" style="background:rgba(255,255,255,0.02);padding:12px">
+                  <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);margin-bottom:10px">Bench Press - 4 sets</div>
+                  <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);margin-bottom:10px">Pull-ups - 3 sets</div>
+                  <div style="padding:12px 14px;border-radius:10px;background:rgba(0,0,0,0.06);">Shoulder Press - 4 sets</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside style="flex:1">
+          <div class="card">
+            <h4>Goals Progress</h4>
+            <div style="margin-top:12px">
+              <div style="display:flex;justify-content:space-between"><small style="color:var(--muted)">Weight Loss</small><small>8/10 kg</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0"><div style="width:80%;height:100%;background:linear-gradient(90deg,#16a34a,#34d399);border-radius:8px"></div></div>
+
+              <div style="display:flex;justify-content:space-between;margin-top:8px"><small style="color:var(--muted)">Weekly Workouts</small><small>14/20</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0"><div style="width:70%;height:100%;background:linear-gradient(90deg,#3b82f6,#60a5fa);border-radius:8px"></div></div>
+
+              <div style="display:flex;justify-content:space-between;margin-top:8px"><small style="color:var(--muted)">Protein Intake</small><small>120/150 g/day</small></div>
+              <div style="height:10px;background:rgba(255,255,255,0.03);border-radius:8px;margin:8px 0"><div style="width:80%;height:100%;background:linear-gradient(90deg,#8b5cf6,#60a5fa);border-radius:8px"></div></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Weight Trend (6 Months)</h3>
+          <canvas id="weightTrend"></canvas>
+        </div>
+        <div class="card">
+          <h3>Workouts This Week</h3>
+          <canvas id="workoutsBar"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">© 2025 FitTrack</footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
